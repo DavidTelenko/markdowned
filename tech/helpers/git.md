@@ -46,6 +46,15 @@ git switch $branch # fix/regex-lookahead
 git merge $remote/$branch # origin/fix/regex-lookahead
 ```
 
+### Switch merge
+
+```sh
+# modify some file on main
+git switch origin/main -c new-branch -m
+```
+
+- `-m` - merges the changes from latest main and if there's no conflict applies current diff
+
 ### List remotes
 
 ```sh
