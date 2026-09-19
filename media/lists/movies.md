@@ -39,6 +39,8 @@
 - Furiosa: A Mad Max Saga (2024) (atmospheric) [8/10]
 - What Women Want (2000) (warm) [8/10]
 - Monty Python and the Holy Grail (1975) (extreme cringe, but based) [7/10]
+- The Gentlemen (2019) (action, but naive) [7/10]
+- End of Watch (2012) (interesting concept, realistic) [8/10]
 
 # To watch
 
@@ -51,7 +53,6 @@
 - Wuthering Heights
 - Space Between Us
 - The King's Speech (2010)
-- The Gentlemen (2019)
 - Babylon (2022)
 - Life of a king
 - Snatch
