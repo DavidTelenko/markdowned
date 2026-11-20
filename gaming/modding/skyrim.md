@@ -110,3 +110,202 @@
 - square fix
 - toggle compass hotkey
 - xTranslator
+
+## Current Modlist
+
+- A Quality World Map
+- Actor Limit Fix
+- Address Library for SKSE Plugins
+- Alchemy XP Fix
+- Alternate Start - Live Another Life - SSE
+- AnimObject Swapper
+- Animated Static Reload Fix - NG
+- Animation Motion Revolution
+- Animation Queue Fix
+- Assorted Animation Fixes
+- Assorted mesh fixes
+- Aurora Fix
+- B.O.O.B.I.E.S (aka Immersive Icons)
+- Barter Limit Fix
+- Base Object Swapper
+- Bash Bug Fix
+- Believable weapons
+- Better Container Controls for SkyUI
+- Better Jumping SE
+- Blackreach Tentacle Mesh Fix
+- Bottom_separator
+- Bound Weapon Fix
+- Bug Fixes SSE
+- Camera Persistence Fixes
+- Carriage and Ferry Travel Overhaul (Formerly Complete Fast Travel Overhaul)
+- Chillwind Depths CTD Fix
+- Classic Sprinting Redone (SKSE64)
+- College of Winterhold Quest Start Fixes
+- Combat Music Fix NG Updated
+- Configs
+- Console Commands Extender - Anniversary Edition Update
+- ConsolePlusPlus
+- ConsoleUtilSSE NG
+- Constructible Object Custom Keyword System
+- Container Item Distributor
+- Contextual Crosshair
+- Core_separator
+- CrashLogger
+- Creep Cluster Collision Fixes
+- CritterSpawn Congestion Fix
+- Crosshair-aligned Crossbow
+- DLL Plugin Loader
+- DPI Scaling Fix
+- Dear Diary C.O.C.K.S. Mode
+- Dear Diary Dark Mode (warm text)
+- Dear Diary Modern Wait Menu
+- Dear Diary Static Skill Leveling Rewritten
+- Disable Cinematic Kills
+- Disable Follower Collision
+- Dragon Claws Auto-Unlock
+- Dragonactorscript infinite loop fix
+- Dual Casting Fix
+- Dwemer Ballista Crash fix
+- DynDOLOD DLL NG
+- DynDOLOD Resources SE
+- Dynamic Animation Casting
+- ENB Helper SE
+- EVLaS Skyrim Underside
+- Engine Fixes - skse64 Preloader ONLY
+- Enhanced Enemy AI SE
+- Enhanced Invisibility
+- Enhanced Reanimation
+- Enhanced Volumetric Lighting and Shadows (EVLaS)
+- Equip Enchantment Fix
+- Exit Sneak On Sprint
+- Experience
+- Face Discoloration Fix
+- Faster Horse Dismount SSE (with optional Faster Mounting)
+- First Person Animation Teleport Bug Fix
+- First Person Sneak Strafe-Walk Stutter Fix
+- Fix Note icon for SkyUI (SKSE64 plugin)
+- Fixed Skeever Dinner Meshes for Skyrim Particle Patch
+- Floating Ash Pile Fix
+- Follower Trap Safety
+- FormList Manipulator - FLM
+- Fuz Ro D-oh - Silent Voice
+- Gameplay_separator
+- Ghost Pile Seam Fix (Skyrim Particle Patch)
+- Graphics_separator
+- Green Water Cubemap Fix
+- Guild Master's Armor First Person Texture Fix
+- HD Local Map
+- High Gate Ruins Puzzle Reset Fix
+- I'm Walkin' Here NG with Pets
+- ImGui Icons
+- Immersive Equipment Displays
+- Improved Camera SE
+- Infinity UI
+- Insignificant Object Remover
+- Instantly Skip Dialogue NG
+- Inventory Interface Information Injector
+- JContainers SE
+- Keyword Item Distributor
+- Keywords Fixed
+- KiLoader for Skyrim
+- King Olaf's Fire Festival Not Ending Fix
+- Knotwork
+- LORKHAN - Soundtrack Replacer
+- Labyrinthian Shalidor's Maze Fixes
+- LeveledList Crash Fix
+- Lights Out. Solitude Lighthouse Fix
+- Local Map Upgrade
+- Locations_separator
+- Locked Empty Container Activate Text Fix
+- MCM Helper
+- MQ104PlayerScript Fix
+- Mage Armor Script Fix
+- Magic Student (WIChangeLocation04) Quest Fix
+- Main Menu Background For Dear Diary Dark Mode
+- Make Non-Exploitable Crossbow Slow Again For Requiem SSE
+- Media Keys Fix SKSE
+- MergeMapper
+- Mfg Fix
+- Modern Brawl Bug Fix
+- Modern Clap Bug Fix
+- Modern Toggle Walk-Run Fix 1.6.1130 and newer
+- Modern Wait Menu
+- More Informative Console
+- Mount Anthor Dragon Fix
+- NPC AI Process Position Fix - NG
+- NVIDIA Reflex Support
+- Neloth's Experimental Subject Quest (DLC2TTR4a) Fix
+- Nemesis Unlimited Behavior Engine
+- No More Swimming In Air - Fixed Floating SwimIdle
+- Non-Exploitable Crossbow Reloading SE
+- Open Animation Replacer
+- Ore Vein Cube Map and Shader Fixes
+- Ore Vein Texture Fix
+- Paired Animation Improvements
+- Papyrus Extender
+- Papyrus Tweaks NG
+- PapyrusUtil AE SE - Scripting Utility Functions
+- Particle Patch for ENB
+- Payload Interpreter
+- Proving Honor Companions Quest Progression Fix
+- Quest Journal Limit Bug Fixer - Recover Disappeared Quests
+- Quick Light SE
+- QuickLoot IE
+- Reading Interface Tweaks - Books and Notes
+- Recursion Monitor
+- RemoveAllItems Freeze Fix
+- Requiem - The Roleplaying Overhaul
+- Rock Traps Trigger Fixes
+- Root_separator
+- SCROTE BSA Version
+- SSE Creation Kit Fonixdata Lip Sync Fix
+- SSE Display Tweaks
+- SSE Engine Fixes
+- SSS-CT - Slaughterfish Stay Submerged - Collision Tweak
+- STB_ResistsWidget
+- Save Unbaker
+- Scaleform Translation Plus Plus NG - Updated
+- Scare my Enemy Bug Fix
+- Scrambled Bugs
+- Script Effect Archetype Crash Fix
+- Serana's Hood Fix
+- Shadow Boost
+- Shoeless Bandit Fix (ESL or Skypatcher)
+- Simple Offence Suppression
+- Simplest Horses (and other mounts)
+- SkyUI
+- SkyUI - Ghost Item Bug Fix
+- Skyland - A Landscape Texture Overhaul
+- Skyrim Outfit System SE Revived
+- Skyrim Script Extender (SKSE64)
+- Skyrim Souls RE - Updated
+- Sound Fix for Large Sector Drives
+- Sound Hammering Sounds
+- Sound Record Distributor
+- Source of Stalhrim Quest Fix
+- Spell Perk Item Distributor
+- Spiders of Solstheim - Transparency Fix
+- Sprint Sneak Movement Speed Fix
+- Stamina of Steeds
+- Static Skill Leveling Rewritten
+- Stay At The System Page NG
+- Surreal Lighting
+- Survival Mode - Disable By Default
+- Swiftly Order Squad - Follower Commands UI
+- The Cleansing of the Creation Club
+- Toggle Compass Hotkey
+- TrueHUD - HUD Additions
+- UI_separator
+- Universal Unwanted Effects Clearer - Visual Effects - Imagespace Modifiers - Effect Shaders - Clairvoyance
+- Unofficial Skyrim Special Edition Patch - USSEP
+- Vendor Respawn Fix
+- WE05 Script Fix
+- WIDeadBodyCleanupScript Crash Fix
+- Widescreen Scale Removed for 1-6-1130 and higher
+- Wiseman303's Flora Fixes - Revamped
+- World Encounter Hostility Fix
+- Yes Im Sure
+- Zero Bounty Hostility Fix
+- dunPOISoldiersRaidOnStart Script Tweak
+- moreHUD SE
+- powerofthree's Tweaks
