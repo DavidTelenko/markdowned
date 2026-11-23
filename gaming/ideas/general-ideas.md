@@ -225,3 +225,9 @@ What is this document? This is just my long list of general already implemented 
 
 - Spells, bullets, druid spying
 - Map icon, smell, trace
+
+# Animations
+
+- Randomize based on skill level (kenshi like), the better the skill the
+  fancier the animations
+- Just randomize animations, have several variants for each and select randomly
