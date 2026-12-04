@@ -2,12 +2,13 @@
 
 - [x] [Monster](https://myanimelist.net/anime/19/Monster)
 - [ ] [Sousou no Frieren (Frieren: Beyond Journey's End)](https://myanimelist.net/anime/52991/Sousou_no_Frieren)
-- [ ] [Cowboy Bebop](https://myanimelist.net/manga/173/Cowboy_Bebop)
+- [ ] [Cowboy Bebop](https://myanimelist.net/anime/1/Cowboy_Bebop)
 - [ ] [Fullmetal Alchemist: Brotherhood](https://myanimelist.net/anime/5114/Fullmetal_Alchemist__Brotherhood)
 - [x] [Fullmetal Alchemist](https://myanimelist.net/anime/121/Fullmetal_Alchemist)
 - [x] [Jobless Reincarnation](https://myanimelist.net/anime/39535/Mushoku_Tensei__Isekai_Ittara_Honki_Dasu)[1]
 - [x] [Jobless Reincarnation](https://myanimelist.net/anime/39535/Mushoku_Tensei__Isekai_Ittara_Honki_Dasu)[2]
 - [x] [Heion Sedai no Idaten-tachi](https://myanimelist.net/anime/42625/Heion_Sedai_no_Idaten-tachi)
+- [ ] [Fool Night](https://myanimelist.net/anime/64459/Fool_Night)
 - [ ] [Paranoia Agent](https://myanimelist.net/anime/323/Mousou_Dairinin/)
 - [ ] [Overlord](https://myanimelist.net/anime/29803/Overlord)
 - [ ] [To Be Hero X](https://myanimelist.net/anime/53447/Tu_Bian_Yingxiong_X)
