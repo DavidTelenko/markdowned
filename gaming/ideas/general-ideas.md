@@ -231,3 +231,7 @@ What is this document? This is just my long list of general already implemented 
 - Randomize based on skill level (kenshi like), the better the skill the
   fancier the animations
 - Just randomize animations, have several variants for each and select randomly
+
+# Mind control
+
+- Spell similar to boogie bomb in Fortnite (where all npcs in area of effect need to dance some fun emote)
