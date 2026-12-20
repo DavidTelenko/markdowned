@@ -41,10 +41,10 @@
 - Monty Python and the Holy Grail (1975) (extreme cringe, but based) [7/10]
 - The Gentlemen (2019) (action, but naive) [7/10]
 - End of Watch (2012) (interesting concept, realistic) [8/10]
+- Kinds of Kindness [6/10] (complicated, surreal, cringy)
 
 # To watch
 
-- Kinds of Kindness
 - Project Hail Mary
 - The Usual Suspects
 - Don't look up
