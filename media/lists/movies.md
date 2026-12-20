@@ -42,6 +42,7 @@
 - The Gentlemen (2019) (action, but naive) [7/10]
 - End of Watch (2012) (interesting concept, realistic) [8/10]
 - Kinds of Kindness [6/10] (complicated, surreal, cringy)
+- Life of a king [7/8] (simple, easy, naive, kind)
 
 # To watch
 
@@ -54,7 +55,6 @@
 - Space Between Us
 - The King's Speech (2010)
 - Babylon (2022)
-- Life of a king
 - Snatch
 - Wildflower
 - War dogs
