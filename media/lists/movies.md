@@ -42,7 +42,8 @@
 - The Gentlemen (2019) (action, but naive) [7/10]
 - End of Watch (2012) (interesting concept, realistic) [8/10]
 - Kinds of Kindness [6/10] (complicated, surreal, cringy)
-- Life of a king [7/8] (simple, easy, naive, kind)
+- Life of a king [7/10] (simple, easy, naive, kind)
+- Chaos Walking [7/10] (interesting concept, incomplete)
 
 # To watch
 
@@ -58,7 +59,6 @@
 - Snatch
 - Wildflower
 - War dogs
-- Chaos Walking
 - John Carter
 - The Wonderful Story of Henry Sugar (2023)
 - Black Mass
