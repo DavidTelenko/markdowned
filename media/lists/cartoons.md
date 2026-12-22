@@ -4,6 +4,7 @@
 - Turbo
 - Puss in Boots: The Last Wish
 - Strange Love (2015)
+- Ray Gunn [9/10]
 
 # To watch
 
